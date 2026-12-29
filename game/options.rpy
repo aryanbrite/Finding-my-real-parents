@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("harry potter and the philoophers stone")
+define config.name = _("Finding my real parents Part 1")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set

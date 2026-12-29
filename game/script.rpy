@@ -26,6 +26,7 @@ image bg bloack:
 define e = Character("Dumbelldore")
 define p = Character("McGonagall")
 define h = Character("Hagrid")
+define ron = Character("Ron")
 define harry = Character("Harry (You)")
 
 
@@ -294,6 +295,7 @@ label call:
     harry "Mom, Dad.. Where are you ?"
     harry "lets go back"
     scene bg black with dissolve
+    jump stay
     return
 
 label letterday:
@@ -330,5 +332,52 @@ centered "{size=+10}After this, Hagrid came back to take Harry. It was a long st
 scene bg hogwarts
 "This is Hogwarts"
 "The School of Magic"
+
+scene bg hbg with dissolve
+show m idle at left with Dissolve(0.1)
+p "welcome to Hogwarts students"
+p "Now you all will be sorted into houses"
+show harry happy with Dissolve(0.1)
+p "So be ready, and best of luck for your first years"
+show her sad with Dissolve(0.1)
+hide m idle at left with Dissolve(0.1)
+show ron smile at left with Dissolve(0.1)
+show harry happy at right with Dissolve(0.1)
+
+harry "In which house do I want to go?"
+
+jump question
+
+label question:
+
+    menu:
+        "Which house do you want to ask about?"
+
+        "How is Slytherin?":
+            ron "It's the place where the darkest wizards come from. Really bad people. They are ambitious and cunning, but you should be careful."
+
+        "How is Gryffindor?":
+            ron "My entire family is from Gryffindor. They are brave and smart. It's where people who stand up for what's right belong."
+
+        "How is Hufflepuff?":
+            ron "Hufflepuff is full of loyal, patient and hardworking people. They're always there for their friends."
+
+        "How is Ravenclaw?":
+            ron "Ravenclaw is for the clever ones. They're intelligent, curious and love learning new things."
+
+    menu:
+        "Do you want to ask me anything else?"
+
+        "Yes, I have more questions.":
+            jump question
+
+        "No, I'm done.":
+            ron "Alright! Let's hope you get into a good house!"
+            return
+
+
+
+
+
 
 
