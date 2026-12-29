@@ -240,6 +240,7 @@ label runaway:
 
                         "Maybe not":
                                 "Am I really sure ?"
+                                scene bg list with dissolve
                                 "I wont get this chance again. I have the entire list of all the potters in the city"
                                 menu:
                                     "Lets do it":
@@ -258,11 +259,21 @@ label runaway:
         
 
 label stay:
+    scene bg harrysitting with dissolve
+    "Another morning"
+    "Takes long breath"
+    harry "where are they.."
+    harry "who am i ??"
+    "The grass started shaking"
+    harry "what is happening ?"
+    scene bg black with dissolve
+    centered "{size=+10}next day...{/size}"
+    jump letterday
 
-    "hi lol"
 
 label call:
     scene bg dialer with dissolve
+    scene bg list with dissolve
     "Lets start with the first one"
     scene bg black with dissolve
     centered "{size=+10}...{/size}"
@@ -275,19 +286,49 @@ label call:
     pause 4.0
     centered "{size=+10}Oh okay.. Yehh.{/size}"
     centered "{size=+10}Sorry, No No its fine{/size}"
-    scene bg dialer with dissolve
-    harry "I called 40% of the Potters in the town."
+    scene bg list with dissolve
+    harry "I called 40 percent of the Potters in the town."
     harry "No success. "
-    scene bg phonebooth with dissolve
+    scene bg dialer with dissolve
     harry "Shitttt"
     harry "Mom, Dad.. Where are you ?"
     harry "lets go back"
     scene bg black with dissolve
-    
-
-
-
-    
-
-
     return
+
+label letterday:
+    scene bg galexy with dissolve
+    show harry letter with Dissolve(0.3)
+    pause(2)
+    harry "Who is writing a letter addressed to me?"
+    harry "Let's open this..."
+    scene bg black with dissolve
+    centered "{size=+10}
+HOGWARTS SCHOOL of WITCHCRAFT and WIZARDRY \n
+
+Headmaster: Albus Dumbledore\n
+
+Dear Mr Potter,\n
+
+We are pleased to inform you that you have been accepted at Hogwarts School of Witchcraft and Wizardry.\n
+
+Please find enclosed a list of all necessary books and equipment.\n
+
+Term begins on 1 September.\n
+
+Yours sincerely,\n
+
+Minerva McGonagall\n
+Deputy Headmistress\n
+{/size}"
+
+
+harry "what ?"
+harry "is this a joke?"
+
+centered "{size=+10}After this, Hagrid came back to take Harry. It was a long story, but Harry got to know that he is actually a wizard from the wizarding world, and the story continues in the wizarding world. at Hogwarts {/size}"
+scene bg hogwarts
+"This is Hogwarts"
+"The School of Magic"
+
+
