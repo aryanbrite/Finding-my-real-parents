@@ -209,12 +209,33 @@ label runaway:
     menu:
         "leave":
             harry "Lets go.."
+
+            scene bg itsraining
+            harry "Itss. Itss.. raining.."
+            harry "Should I go back ?"
+            menu: 
+                "I think I should wait and go back..":
+                    jump stay
+                "Nooo !! I cant bare this anymore. I wont get this oppertunity to run away !":
+                    scene time toleavezoom1 with dissolve
+                    "Run !"
+                    scene time toleavezoom2 with dissolve
+                    "Run !!"
+                    "Its a really rainy weather"
+                    scene time toleavezoom3 with dissolve
+                    "Run !!!"
+                    scene bg black with dissolve
+                    centered "{size=+20}.....{/size}"
+                    scene 
+                    
+                    
             
         "I think I should wait...":
             jump stay
         
 
 label stay:
+
 
 
     
