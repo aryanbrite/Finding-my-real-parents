@@ -10,6 +10,10 @@ image bg nightsky:
     "images/bg nightsky.png"
     xysize (1920, 1080)
 
+image bg galexy:
+    "images/bg galexy.png"
+    xysize (1920, 1080)
+
 image bg hagrid:
     "images/bg_hagrid.png"
     xysize (1920, 1080)
@@ -17,6 +21,7 @@ image bg hagrid:
 
 define e = Character("Dumbelldore")
 define p = Character("McGonagall")
+define h = Character("Hagrid")
 
 
 # The game starts here.
@@ -40,7 +45,7 @@ label start:
     "Its a little cold and the lights are looking pale yellow"
     "kach kach kach kach"
     "whos this ?"
-    show d idle with Dissolve
+    show d idle with Dissolve(0.3)
     "an old man..."
 
     e "unhmmm"
@@ -59,12 +64,12 @@ label start:
     hide d idle with Dissolve(0.1)
     show m idle with Dissolve(0.1)
 
-    p "the dark lord killed by a small infant ? how is that possible."
+    p "the dark lord killed by a small infant ? how is that possible"
 
     hide m idle with Dissolve(0.1)
     show d idle with Dissolve(0.1)
 
-    e "Hmmm i know its hard to belive but certainly, that's the truth. "
+    e "Hmmm i know its hard to belive but certainly, that's the truth"
 
     hide d idle with Dissolve(0.1)
     show m idle with Dissolve(0.1)
@@ -76,7 +81,7 @@ label start:
     hide m idle with Dissolve(0.1)
     show d idle with Dissolve(0.1)
 
-    e "but this is his own blood.. this is where this kid belongs."
+    e "but this is his own blood.. this is where this kid belongs"
     show d idle at left with Dissolve(0.1)
     show m idle at right with Dissolve(0.1)
 
@@ -100,18 +105,48 @@ label start:
         " "
         "Agree with Professor Dumbledore and move on":
             jump choice1
-        "Show a face which says that you are not agreeing.":
+        "Show a face which says that you are not agreeing":
             jump choice2
 
     label choice1:
         p "...."
+        p "Have you tried the new Cockroach candy?"
+        jump thingmenu
 
     label choice2:
         p "...."
+        p "Have you tried the new Cockroach candy?"
+        p "OH look Hagrid is already here"
+        jump thingmenu
+
+    label thingmenu:
+        menu:
+            "Professor McGonagall"
+            "Oh, I wonder who was stealing those from my desk":
+                jump hilol1
+            "No, I'm sure that Douglys makes the best Phoenix candy":
+                jump hilol1
     
+    label hilol1:
+        show d idle with Dissolve(0.1)
+        p "Unnn.. OH haryy"
+        show d idle at left with MoveTransition(0.2)
+        show m idle with Dissolve(0.1)
+        e "This Kid is going to a great Wizard"
+        show hagrid mom with Dissolve(0.1)
+        h "I'll miss you a lottttt"
+        p "No no no Hagrid. don't cry its gonna be just a few years."
+        scene bg galexy
+        show harry infant with dissolve
+        e "I have written everything in this letter"
+
+        hide harry infant with dissolve
+
+        "That night, Dumbledore cast a spell on the house of Harry Potter to keep him safe from all of his enemies."
+        "He told about this protection to his aunt in the letter and explicitly mentioned that this boy should not leave this home."
+        "Otherwise, it won't be safe for him."
 
         
-
     
 
 
