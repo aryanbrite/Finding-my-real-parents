@@ -11,11 +11,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-v1.0.0-orange?style=for-the-badge&labelColor=222222" alt="Version">
+  <img src="https://img.shields.io/badge/Engine-Ren%27Py-e83e4d?style=for-the-badge&labelColor=222222" alt="Ren'Py">
+  <img src="https://img.shields.io/badge/Genre-Visual%20Novel-6a4c93?style=for-the-badge&labelColor=222222" alt="Visual Novel">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge&labelColor=222222" alt="License">
-  <img src="https://img.shields.io/badge/Open%20Source-Yes-blue?style=for-the-badge&labelColor=222222" alt="Open Source">
-  <img src="https://img.shields.io/badge/Built%20With-HTML%20%26%20CSS-ffd519?style=for-the-badge&labelColor=222222" alt="Built With HTML & CSS">
-  <img src="https://img.shields.io/badge/Hack%20Club-❤-ec3750?style=for-the-badge&labelColor=222222" alt="Hack Club">
-  <img src="https://img.shields.io/badge/Made%20with-❤-red?style=for-the-badge&labelColor=222222" alt="Made with Love">
+  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-ffd519?style=for-the-badge&labelColor=222222" alt="Platform">
+  <img src="https://img.shields.io/badge/Hack%20Club-%E2%9D%A4-ec3750?style=for-the-badge&labelColor=222222" alt="Hack Club">
 </p>
 
 > [!IMPORTANT]
@@ -47,10 +47,14 @@ I also used a GUI kit from the internet for making this.
 1) Clone the repository:
 
 ```sh
- git clone https://github.com/aryanbrite/me.git 
+ git clone https://github.com/aryanbrite/harry-potter-and-the-philoophers-stone.git 
 ```
 
-2) Open index.html in your browser.
+2) Install RenPy
+
+3) Import project. 
+
+3) Click on launch project.
 
 ---
 
