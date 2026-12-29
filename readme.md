@@ -1,4 +1,4 @@
-<p align="center"> <img src="" width="128" height="128" alt="Aryan Brite website logo">
+<p align="center"> <img src="game/images/harry happy.png" width="128" height="128" alt="Aryan Brite website logo">
 </p>
 
 <h1 align="center">Finding my real Parents (Harry Potter)</h1>
