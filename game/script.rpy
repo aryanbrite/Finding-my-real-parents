@@ -40,58 +40,58 @@ label start:
     "Its a little cold and the lights are looking pale yellow"
     "kach kach kach kach"
     "whos this ?"
-    show d idle with dissolve
+    show d idle with Dissolve
     "an old man..."
 
     e "unhmmm"
     e "so you are already here miss McGonagall"
 
-    hide d idle with dissolve
-    show m idle
+    hide d idle with Dissolve(0.1)
+    show m idle with Dissolve(0.1)
 
     p "why not professor. is that true ? is he really dead ?"
 
-    hide m idle with dissolve
-    show d idle with dissolve
+    hide m idle with Dissolve(0.1)
+    show d idle with Dissolve(0.1)
 
     e "well.. thats true.."
 
-    hide d idle with dissolve
-    show m idle with dissolve
+    hide d idle with Dissolve(0.1)
+    show m idle with Dissolve(0.1)
 
     p "the dark lord killed by a small infant ? how is that possible."
 
-    hide m idle with dissolve
-    show d idle with dissolve
+    hide m idle with Dissolve(0.1)
+    show d idle with Dissolve(0.1)
 
     e "Hmmm i know its hard to belive but certainly, that's the truth. "
 
-    hide d idle with dissolve
-    show m idle with dissolve
+    hide d idle with Dissolve(0.1)
+    show m idle with Dissolve(0.1)
 
     p "is this kid really safe here ?"
     p "i was here this whole day professor"
     p "these magloos are really bad..."
 
-    hide m idle with dissolve
-    show d idle with dissolve
+    hide m idle with Dissolve(0.1)
+    show d idle with Dissolve(0.1)
 
     e "but this is his own blood.. this is where this kid belongs."
-    show d idle at left with dissolve
-    show m idle at right with dissolve
+    show d idle at left with Dissolve(0.1)
+    show m idle at right with Dissolve(0.1)
 
     p "but where is he ?"
     e "I used a postal service to parcel him"
     scene bg nightsky
-    show hagrid riding at left with dissolve
-    show hagrid riding at right with move
+    show hagrid riding at left with Dissolve(0.1)
+    show hagrid riding at right with MoveTransition(1)
 
     "A giant man arrives on a flying scooter"
 
     scene bg firstnight
 
-    show d idle at left with dissolve
-    show m idle at right with dissolve
+    show d idle at left with Dissolve(0.3)
+    show m idle at right with Dissolve(0.3)
 
     p "Professor do you really trust him?"
     e "I can trust my life on Hagrid"
