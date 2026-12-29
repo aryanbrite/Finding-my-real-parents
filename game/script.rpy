@@ -204,7 +204,7 @@ label hg:
 
 label runaway:
     scene bg galexy
-    pause 1s
+    pause 1.0
     show time toleave with Dissolve(0.4)
     menu:
         "leave":
