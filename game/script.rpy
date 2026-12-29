@@ -18,6 +18,10 @@ image bg hagrid:
     "images/bg_hagrid.png"
     xysize (1920, 1080)
 
+image bg bloack:
+    "images/bg black.png"
+    xysize (1920, 1080)
+
 
 define e = Character("Dumbelldore")
 define p = Character("McGonagall")
@@ -142,17 +146,25 @@ label start:
 
         hide harry infant with dissolve
 
-        "That night, Dumbledore cast a spell on the house of Harry Potter to keep him safe from all of his enemies."
-        "He told about this protection to his aunt in the letter and explicitly mentioned that this boy should not leave this home."
-        "Otherwise, it won't be safe for him."
+"That night, Dumbledore cast a spell on the house of Harry Potter to keep him safe from all of his enemies."
+"He told about this protection to his aunt in the letter and explicitly mentioned that this boy should not leave this home."
+"Otherwise, it won't be safe for him."
 
-        
-    
+label intro:
+    scene bg galexy
+    show hp logo with Dissolve(1.5)
+    pause 4.0
 
+    hide hp logo with Dissolve(1)
+    scene bg black
 
+    centered "{size=+20}8 years later{/size}"
 
+    centered "{size=+10}Harry now lives with their aunt and uncle{/size}"
 
-
-    # This ends the game.
+    centered "{size=+10}and their son Dudley{/size}"
+    centered "{size=+10}his life is miserable with them{/size}"
+    centered "{size=+10}you dont really wanna live there but you dont have any other option{/size}"
+    centered "{size=+10}you are trying to find who your parents really are{/size}"
 
     return
