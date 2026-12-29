@@ -26,6 +26,7 @@ image bg bloack:
 define e = Character("Dumbelldore")
 define p = Character("McGonagall")
 define h = Character("Hagrid")
+define harry = Character("Harry (You)")
 
 
 # The game starts here.
@@ -152,8 +153,10 @@ label start:
 
 label intro:
     scene bg galexy
-    show hp logo with Dissolve(1.5)
+    play music "audio/harry_potter.mp3"
     pause 4.0
+    show hp logo with Dissolve(1.5)
+    pause 7.0
 
     hide hp logo with Dissolve(1)
     scene bg black
@@ -166,5 +169,55 @@ label intro:
     centered "{size=+10}his life is miserable with them{/size}"
     centered "{size=+10}you dont really wanna live there but you dont have any other option{/size}"
     centered "{size=+10}you are trying to find who your parents really are{/size}"
+    centered "{size=+10}you are a little different{/size}"
+    centered "{size=+10}these qustions are so frustating for you{/size}"
+    centered "{size=+10}do you really wanna know the answers ?{/size}"
+
+    scene bg galexy
+
+    menu:
+        "Yes":
+            jump hg
+        "Yes":
+            jump hg
+        "Yes":
+            jump hg
+        "Yes":
+            jump hg
+        "Yes":
+            jump hg
+    
+label hg:
+    scene bg sadharry
+    "You are serving everyone breakfast"
+    "They dont really like you"
+    "Dudley bullied you today as well"
+
+    scene bg galexy
+
+    menu:
+        "what will you do ?"
+        "run away go find your parents":
+            jump runaway
+        "i dont really have any other option":
+            jump stay
+
+label runaway:
+    scene bg galexy
+    pause 1s
+    show time toleave with Dissolve(0.4)
+    menu:
+        "leave":
+            harry "Lets go.."
+            
+        "I think I should wait...":
+            jump stay
+        
+
+label stay:
+
+
+    
+
 
     return
