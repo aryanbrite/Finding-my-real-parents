@@ -1,0 +1,13 @@
+STATIC FREE EDITION LICENSE
+
+This license applies to the copy of the free Static edition that contains it. It covers the original interface graphics and original Ren'Py interface code supplied with Static.
+
+The creator grants you a perpetual, non-exclusive, worldwide license to use the covered materials as supplied in any number of your own free or commercial games. You may distribute them as part of those games, including updates, and show the interface in screenshots, trailers and other material promoting those games. You may share the files privately with team members or contractors for work on those games. They need their own license for other projects. No payment, royalties or credit to the creator are required.
+
+Keep the interface as supplied. You may not recolor, reskin, redraw, crop, edit or otherwise modify the interface graphics, palette, layout, styling, controls or interface code, or make derivative versions of the interface. You may add or replace your own story, backgrounds, characters and gallery content and set your game's name, version, save directory and build identifiers as described in INTEGRATION.md. The changes needed for those steps are permitted only to set up your game and its content. Keep the interface's design and behavior as supplied.
+
+Do not sell, upload, give away or redistribute the covered materials as a standalone kit, template or asset collection. You may distribute the covered materials within your own games as described above.
+
+The materials remain the property of their respective rights holders. Fonts, the Ren'Py engine and other third-party materials have their own licenses. See THIRD_PARTY.md and the bundled license notices. This license leaves intact any rights you have under those licenses or under applicable law.
+
+The kit is provided as is, with no guarantee of compatibility with every Ren'Py version, operating system or existing project.
