@@ -226,7 +226,30 @@ label runaway:
                     "Run !!!"
                     scene bg black with dissolve
                     centered "{size=+20}.....{/size}"
-                    scene 
+                    scene bg runsee with dissolve
+                    "Finally! Finally!"
+                    scene bg phonebooth with dissolve
+                    "Breathing heavily"
+                    "The rain is calm now"
+                    scene bg dialer
+                    harry "I have some coins in my pocket"
+                    harry "Will this work ?"
+                    menu: 
+                        "Lets take the bet I wanna find my parents":
+                            jump call
+
+                        "Maybe not":
+                                "Am I really sure ?"
+                                "I wont get this chance again. I have the entire list of all the potters in the city"
+                                menu:
+                                    "Lets do it":
+                                        jump call
+                                    "Lets go back :(":
+                                        jump stay
+
+
+
+                    ""
                     
                     
             
@@ -235,6 +258,32 @@ label runaway:
         
 
 label stay:
+
+    "hi lol"
+
+label call:
+    scene bg dialer with dissolve
+    "Lets start with the first one"
+    scene bg black with dissolve
+    centered "{size=+10}...{/size}"
+    centered "{size=+10}Stranger: Hello...{/size}"
+    centered "{size=+10}Hey !!{/size}"
+    centered "{size=+10}un.. Do you know anything about James Potter ?{/size}"
+    centered "{size=+10}Stranger: No. Sorry who is this ?{/size}"
+    centered "{size=+10}I am looking for my parents. I know this is insane but maybe do you know anything about Lilly Potter ?{/size}"
+    centered "{size=+10}few moments later..{/size}"
+    pause 4.0
+    centered "{size=+10}Oh okay.. Yehh.{/size}"
+    centered "{size=+10}Sorry, No No its fine{/size}"
+    scene bg dialer with dissolve
+    harry "I called 40% of the Potters in the town."
+    harry "No success. "
+    scene bg phonebooth with dissolve
+    harry "Shitttt"
+    harry "Mom, Dad.. Where are you ?"
+    harry "lets go back"
+    scene bg black with dissolve
+    
 
 
 
