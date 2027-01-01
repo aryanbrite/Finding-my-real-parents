@@ -374,19 +374,20 @@ label question:
 
         "No, I'm done.":
             ron "Alright! Let's hope you get into a good house!"
-            return
+            jump andar
+label andar:
     hide her sad
     hide ron smile at left
     hide harry happy at right
     scene bg hbg with dissolve
     show m idle with Dissolve(0.1)
-    m "Lets get inside"
+    p "Lets get inside"
     hide m idle with Dissolve(0.1)
     scene bg hog with dissolve
     "The Great Hall"
     "You will be sorted into a house"
     "The sorting hat will sort you into the house"
-    scene harry hat with Dissolve(0.1)
+    show harry hat with Dissolve(0.1)
     hat "Hmmmm..."
     hat "Brilliant boy"
     hat "You have that potential"
@@ -397,8 +398,12 @@ label question:
     harry "Slytherin has everything that you need to become successful"
     harry "please don't be Slytherin"
     hat "ok thenn.."
-    harry "Gryffindor"
+    harry "Gryffindor !!!"
+    hide harry hat with Dissolve(0.1)
+    scene bg hgdinner with dissolve
+    "You are having the most delicious dinner of your life"
+    scene bg hog with dissolve
+    show d idle with Dissolve(0.1)
+    d "Your house captains will lead you towards your door"
+    hide d idle with Dissolve(0.1)
     
-
-
-
