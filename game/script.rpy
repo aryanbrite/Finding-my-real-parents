@@ -406,4 +406,14 @@ label andar:
     show d idle with Dissolve(0.1)
     d "Your house captains will lead you towards your door"
     hide d idle with Dissolve(0.1)
-    
+    scene bg black dissolve
+    centered "{size=+10}And that is how Harry Potter lived his long life inside the wizarding world{/size}"
+    centered "{size=+10}Part 2 coming soon{/size}"
+    centered "{size=+10}Directed by Aryan Brite{/size}"
+    centered "{size=+10}Lead producer Aryan Brite{/size}"
+    centered "{size=+10}Fan-made fiction story{/size}"
+    centered "{size=+10}All the copyright of the Wizarding World is reserved to J.K. Rowling and Warner Bros{/size}"
+    centered "{size=+10}All the copyright of the Wizarding World is reserved to J.K. Rowling and Warner Bros{/size}"
+    centered "{size=+10}Thank you for playing{/size}"
+    centered "{size=+10}Made with love by an indie developer, Aryan Brite{/size}"
+
