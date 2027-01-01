@@ -404,9 +404,10 @@ label andar:
     "You are having the most delicious dinner of your life"
     scene bg hog with dissolve
     show d idle with Dissolve(0.1)
-    d "Your house captains will lead you towards your door"
+    e "Your house captains will lead you towards your door"
     hide d idle with Dissolve(0.1)
-    scene bg black dissolve
+    scene bg black with dissolve
+
     centered "{size=+10}And that is how Harry Potter lived his long life inside the wizarding world{/size}"
     centered "{size=+10}Part 2 coming soon{/size}"
     centered "{size=+10}Directed by Aryan Brite{/size}"
