@@ -28,6 +28,7 @@ define p = Character("McGonagall")
 define h = Character("Hagrid")
 define ron = Character("Ron")
 define harry = Character("Harry (You)")
+define hat = Character("Sorting Hat")
 
 
 # The game starts here.
@@ -374,10 +375,30 @@ label question:
         "No, I'm done.":
             ron "Alright! Let's hope you get into a good house!"
             return
-
-
-
-
+    hide her sad
+    hide ron smile at left
+    hide harry happy at right
+    scene bg hbg with dissolve
+    show m idle with Dissolve(0.1)
+    m "Lets get inside"
+    hide m idle with Dissolve(0.1)
+    scene bg hog with dissolve
+    "The Great Hall"
+    "You will be sorted into a house"
+    "The sorting hat will sort you into the house"
+    scene harry hat with Dissolve(0.1)
+    hat "Hmmmm..."
+    hat "Brilliant boy"
+    hat "You have that potential"
+    hat "This is a little hard for me"
+    harry "please don't be Slytherin"
+    harry "please don't be Slytherin"
+    hat "Not Slytherin?"
+    harry "Slytherin has everything that you need to become successful"
+    harry "please don't be Slytherin"
+    hat "ok thenn.."
+    harry "Gryffindor"
+    
 
 
 
