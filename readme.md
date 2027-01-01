@@ -19,7 +19,7 @@
 </p>
 
 > [!IMPORTANT]
-> **AI Usage:** used it for debugging and asked how to get the text in centre. I also asked AI to import this GUI kit into my project (https://silvernorth.itch.io/static-free-renpy-horror-gui-kit)
+> **AI Usage:** used it for debugging and asked how to get the text in centre. I also asked AI to import this GUI kit into my project (https://silvernorth.itch.io/static-free-renpy-horror-gui-kit) I also asked AI to fix a centring bug.
 >
 > Around 1 hour of my laps recording was wrong, and I forgot to stop that laps recording. Please exclude that laps from reviewing and reduce 1-hour 
 
